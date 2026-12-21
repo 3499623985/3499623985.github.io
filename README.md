@@ -22,7 +22,7 @@ app/
 | 应用 | 支持页 | 隐私政策 |
 | --- | --- | --- |
 | Wordtide | https://3499623985.github.io/app/wordtide/support.html | https://3499623985.github.io/app/wordtide/privacy.html |
-| Spellshore | https://3499623985.github.io/app/spellshore/support.html | https://3499623985.github.io/app/spellshore/privacy.html |
+| Wordtide | https://3499623985.github.io/app/wordtide/support.html | https://3499623985.github.io/app/wordtide/privacy.html |
 | Sudoku Trail | https://3499623985.github.io/app/sudoku-trail/support.html | https://3499623985.github.io/app/sudoku-trail/privacy.html |
 
 ## 日常维护
